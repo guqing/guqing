@@ -84,15 +84,14 @@ As the **principal architect and lead designer** of Halo 2.0's complete rewrite:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 December 2026 - To: 17 December 2026
+From: 11 December 2026 - To: 18 December 2026
 
-Total Time: 22 hrs 28 mins
+Total Time: 8 hrs 17 mins
 
-Markdown     14 hrs 42 mins        ████████████████▒░░░░░░░░   65.45 %
-TypeScript   4 hrs 34 mins         █████░░░░░░░░░░░░░░░░░░░░   20.32 %
-Go           1 hr 30 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.69 %
-Other        1 hr 1 min            █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 %
-JSON         20 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.49 %
+Markdown     6 hrs 12 mins         ██████████████████▓░░░░░░   74.81 %
+TypeScript   1 hr 41 mins          █████░░░░░░░░░░░░░░░░░░░░   20.44 %
+Other        19 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 %
+Go           4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.82 %
 ```
 
 <!--END_SECTION:waka-->
